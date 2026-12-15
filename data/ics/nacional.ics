@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Workrono//Calendario laboral 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Festivos nacionales 2027 España (Workrono)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:nacional-20270101-0@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Año Nuevo
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nacional-20270326-1@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Viernes Santo
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nacional-20270501-2@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Fiesta del Trabajo
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nacional-20271012-3@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Fiesta Nacional de España
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nacional-20271101-4@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Todos los Santos
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nacional-20271206-5@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Día de la Constitución Española
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nacional-20271208-6@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Inmaculada Concepción
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nacional-20271225-7@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Natividad del Señor
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

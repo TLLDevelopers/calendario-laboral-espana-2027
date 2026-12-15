@@ -1,0 +1,140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Workrono//Calendario laboral 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Festivos 2027 Cataluña (Workrono)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:cataluna-20270101-0@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Año Nuevo
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20270106-1@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Epifanía del Señor
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20270326-2@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Viernes Santo
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20270329-3@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Lunes de Pascua
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20270501-4@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Fiesta del Trabajo
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20270624-5@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Día de San Juan
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20270911-6@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Fiesta Nacional de Cataluña
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20271012-7@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Fiesta Nacional de España
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20271101-8@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Todos los Santos
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20271206-9@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Día de la Constitución Española
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20271208-10@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Inmaculada Concepción
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cataluna-20271225-11@workrono.com
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Natividad del Señor
+DESCRIPTION:Fiesta laboral recogida en el anexo de la Resolución de 8 de o
+ ctubre de 2026 (BOE-A-2026-21254). Los festivos locales no están incluido
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,109 @@
+{
+  "dataset": "Calendario laboral de España 2027: festivos por comunidad autónoma",
+  "year": 2027,
+  "version": "1.0.0",
+  "reviewed": "2026-12-15",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+  "attribution": "Datos: Workrono (workrono.com)",
+  "attribution_url": "https://workrono.com/calendario-laboral-2027/datos/",
+  "source": {
+    "id": "BOE-A-2026-21254",
+    "title": "Resolución de 8 de octubre de 2026, de la Dirección General de Trabajo (BOE n.º 254, 13/10/2026)",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254",
+    "pdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-A-2026-21254.pdf"
+  },
+  "local_holidays_included": false,
+  "notes": "Los festivos locales (hasta dos por municipio) los fija cada ayuntamiento y se publican en el boletín de la comunidad o de la provincia: no están incluidos.",
+  "repository": "https://github.com/TLLDevelopers/calendario-laboral-espana-2027",
+  "area": {
+    "slug": "extremadura",
+    "name": "Extremadura"
+  },
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "weekday": "viernes",
+      "name": "Año Nuevo",
+      "type": "national_fixed",
+      "note": ""
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "miércoles",
+      "name": "Epifanía del Señor",
+      "type": "national_not_substituted",
+      "note": ""
+    },
+    {
+      "date": "2027-03-25",
+      "weekday": "jueves",
+      "name": "Jueves Santo",
+      "type": "national_not_substituted",
+      "note": ""
+    },
+    {
+      "date": "2027-03-26",
+      "weekday": "viernes",
+      "name": "Viernes Santo",
+      "type": "national_fixed",
+      "note": ""
+    },
+    {
+      "date": "2027-05-01",
+      "weekday": "sábado",
+      "name": "Fiesta del Trabajo",
+      "type": "national_fixed",
+      "note": ""
+    },
+    {
+      "date": "2027-09-08",
+      "weekday": "miércoles",
+      "name": "Día de Extremadura",
+      "type": "regional",
+      "note": ""
+    },
+    {
+      "date": "2027-10-11",
+      "weekday": "lunes",
+      "name": "Sustitución 15 de agosto",
+      "type": "regional",
+      "note": ""
+    },
+    {
+      "date": "2027-10-12",
+      "weekday": "martes",
+      "name": "Fiesta Nacional de España",
+      "type": "national_fixed",
+      "note": ""
+    },
+    {
+      "date": "2027-11-01",
+      "weekday": "lunes",
+      "name": "Todos los Santos",
+      "type": "national_fixed",
+      "note": ""
+    },
+    {
+      "date": "2027-12-06",
+      "weekday": "lunes",
+      "name": "Día de la Constitución Española",
+      "type": "national_fixed",
+      "note": ""
+    },
+    {
+      "date": "2027-12-08",
+      "weekday": "miércoles",
+      "name": "Inmaculada Concepción",
+      "type": "national_fixed",
+      "note": ""
+    },
+    {
+      "date": "2027-12-25",
+      "weekday": "sábado",
+      "name": "Natividad del Señor",
+      "type": "national_fixed",
+      "note": ""
+    }
+  ]
+}
