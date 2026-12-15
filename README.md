@@ -43,8 +43,8 @@ python scripts/validate.py --boe    # además, compara con el XML del BOE (neces
 Widget (un `iframe` sin JavaScript, cookies ni peticiones a terceros; el pie enlaza a «Workrono», como pide la licencia):
 
 ```html
-<iframe src="https://workrono.com/embed/calendario-laboral-2027/madrid/" title="Festivos laborales 2027: Madrid"
-        width="100%" height="1000" style="border:0;max-width:640px" loading="lazy"></iframe>
+<iframe src="https://workrono.com/embed/calendario-laboral-2027/madrid.html" title="Festivos laborales 2027: Madrid"
+        width="100%" height="1056" style="border:0;max-width:640px" loading="lazy"></iframe>
 ```
 
 ## Correcciones
